@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101510">
+  <title>VolleyLevel</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #101510;
+      color: white;
+      font-family: Arial, sans-serif;
+      padding-bottom: 85px;
+    }
+    header { padding: 28px 20px 15px; }
+    .logo { color: #a4ff38; font-size: 27px; font-weight: 900; }
+    .subtitle { color: #aaa; font-size: 13px; margin-top: 5px; }
+    main { padding: 10px 18px; }
+    .hero {
+      background: linear-gradient(135deg,#263d1c,#111b10);
+      border: 1px solid #49652d;
+      border-radius: 20px;
+      padding: 23px;
+      margin-bottom: 24px;
+    }
+    .hero h1 { font-size: 26px; margin: 0 0 10px; }
+    .hero p { color: #c9d4c1; line-height: 1.5; }
+    button {
+      background: #a4ff38;
+      border: 0;
+      border-radius: 10px;
+      padding: 13px 17px;
+      font-weight: bold;
+      color: #111;
+      cursor: pointer;
+    }
+    h2 { font-size: 19px; margin: 24px 0 13px; }
+    .card {
+      background: #1c231b;
+      border: 1px solid #303a2d;
+      padding: 17px;
+      border-radius: 15px;
+      margin-bottom: 12px;
+    }
+    .card p { color: #aaa; font-size: 13px; }
+    .tag { color: #a4ff38; font-size: 12px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .grid .card { margin: 0; min-height: 110px; }
+    nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: #191f18;
+      display: flex;
+      justify-content: space-around;
+      padding: 15px 3px;
+      border-top: 1px solid #35402e;
+    }
+    nav a { color: #aaa; text-decoration: none; font-size: 12px; }
+    nav a:first-child { color: #a4ff38; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🏐 VOLLEYLEVEL</div>
+    <div class="subtitle">TON COACH DE VOLLEYBALL PERSONNEL</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="tag">BIENVENUE SUR LE TERRAIN</div>
+      <h1>Chaque ballon te fait progresser.</h1>
+      <p>Apprends, entraîne-toi et découvre ton véritable niveau grâce à VolleyLevel.</p>
+      <button onclick="document.getElementById('competences').scrollIntoView({behavior:'smooth'})">Commencer à apprendre</button>
+    </section>
+
+    <h2>Mon espace</h2>
+    <div class="grid">
+      <div class="card">🎯<h3>Mon poste</h3><p>Découvre ton profil.</p></div>
+      <div class="card">📈<h3>Progression</h3><p>Suis tes performances.</p></div>
+    </div>
+
+    <h2 id="competences">Les compétences</h2>
+    <div class="card"><span class="tag">FONDAMENTAL</span><h3>🏐 La manchette</h3><p>Apprends à contrôler le ballon avec tes avant-bras.</p></div>
+    <div class="card"><span class="tag">FONDAMENTAL</span><h3>🙌 La passe haute</h3><p>Apprends à diriger le ballon avec précision.</p></div>
+    <div class="card"><h3>⚡ Le service</h3><p>Développe ton engagement.</p></div>
+    <div class="card"><h3>🔥 L'attaque</h3><p>Travaille ton approche et ta frappe.</p></div>
+
+    <h2>Ton parcours</h2>
+    <div class="card">
+      <h3>🌱 Je débute au volley</h3>
+      <p>Un parcours progressif pour apprendre les bases à ton rythme.</p>
+      <button onclick="alert('Le parcours débutant arrive bientôt !')">Découvrir</button>
+    </div>
+  </main>
+
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#competences">Compétences</a>
+    <a href="#">Progression</a>
+    <a href="#">Profil</a>
+  </nav>
+</body>
+</html>
