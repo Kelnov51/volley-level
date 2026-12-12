@@ -95,6 +95,13 @@
     <p>Suis tes performances.</p>
   </div>
 </div>
+<div class="card">
+  👤
+  <h3>Mon profil</h3>
+  <p id="pseudo-actuel">Joueur débutant</p>
+  <button onclick="modifierPseudo()">Modifier mon pseudo</button>
+</div>
+
 
 <div id="choix-poste" class="card" style="display:none;">
   <h3>Quel est ton poste ?</h3>
@@ -121,7 +128,19 @@ function validerPoste() {
   document.getElementById("choix-poste").style.display = "none";
   localStorage.setItem("posteVolley", poste);
 }
-</script
+</scriptfunction modifierPseudo() {
+  const pseudo = prompt("Quel est ton pseudo ?");
+  if (!pseudo || !pseudo.trim()) return;
+
+  localStorage.setItem("pseudoVolley", pseudo.trim());
+  document.getElementById("pseudo-actuel").textContent = pseudo.trim();
+}
+
+const pseudoEnregistre = localStorage.getItem("pseudoVolley");
+
+if (pseudoEnregistre) {
+  document.getElementById("pseudo-actuel").textContent = pseudoEnregistre;
+}
 
 
     <h2 id="competences">Les compétences</h2>
