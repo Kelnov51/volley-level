@@ -78,11 +78,52 @@
       <button onclick="document.getElementById('competences').scrollIntoView({behavior:'smooth'})">Commencer à apprendre</button>
     </section>
 
-    <h2>Mon espace</h2>
-    <div class="grid">
-      <div class="card">🎯<h3>Mon poste</h3><p>Découvre ton profil.</p></div>
-      <div class="card">📈<h3>Progression</h3><p>Suis tes performances.</p></div>
-    </div>
+    
+<h2>Mon espace</h2>
+
+<div class="grid">
+  <div class="card">
+    🎯
+    <h3>Mon poste</h3>
+    <p id="poste-actuel">Aucun poste sélectionné</p>
+    <button onclick="choisirPoste()">Choisir mon poste</button>
+  </div>
+
+  <div class="card">
+    📈
+    <h3>Progression</h3>
+    <p>Suis tes performances.</p>
+  </div>
+</div>
+
+<div id="choix-poste" class="card" style="display:none;">
+  <h3>Quel est ton poste ?</h3>
+  <select id="poste">
+    <option value="">Choisir un poste</option>
+    <option>Libéro</option>
+    <option>Passeur</option>
+    <option>Central</option>
+    <option>Pointu</option>
+    <option>Réceptionneur-attaquant</option>
+    <option>Polyvalent</option>
+  </select>
+  <button onclick="validerPoste()">Valider</button>
+</div>
+
+<script>
+function choisirPoste() {
+  document.getElementById("choix-poste").style.display = "block";
+}
+
+function validerPoste() {
+  const poste = document.getElementById("poste").value;
+  if (!poste) return;
+  document.getElementById("poste-actuel").textContent = poste;
+  document.getElementById("choix-poste").style.display = "none";
+  localStorage.setItem("posteVolley", poste);
+}
+</script>
+
 
     <h2 id="competences">Les compétences</h2>
     <div class="card"><span class="tag">FONDAMENTAL</span><h3>🏐 La manchette</h3><p>Apprends à contrôler le ballon avec tes avant-bras.</p></div>
